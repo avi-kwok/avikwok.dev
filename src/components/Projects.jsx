@@ -18,6 +18,19 @@ const projects = [
     github: 'https://github.com/avi-kwok/jobhunt-v2',
   },
   {
+    title: 'SixFingers',
+    headline: 'Checks if an image, video or voice clip is AI-generated, and tells you which part flagged it',
+    preview: '/sixfingers-preview.png',
+    previewColor: '#ffffff',
+    description:
+      "AI-generated media is getting way too hard to spot by eye, so I built SixFingers - an open-source detector for images, video and audio. Upload a file and it gets scored by an ensemble trained on frozen CLIP, DINOv2 and SigLIP features (0.991 AUROC, 94.6% detection at a 5% false-positive rate), then read by a visual judge for one overall verdict. I tested Haiku, Sonnet and Opus on 300 images and shipped Haiku, cutting calibration error from 0.186 to 0.026. Inference runs on FastAPI on an Oracle Cloud VM I manage myself.",
+    tags: ['PyTorch', 'FastAPI', 'Claude API', 'CLIP', 'Next.js', 'DINOv2', 'SigLIP', 'Oracle Cloud', 'Vercel'],
+    core: ['PyTorch', 'FastAPI', 'Claude API', 'CLIP'],
+    live: 'https://sixfingers.avikwok.dev',
+    liveLabel: 'Try it out',
+    github: 'https://github.com/avi-kwok/SixFingers',
+  },
+  {
     title: 'Altamyra',
     headline: 'Trackable, personalized learning for students with IEPs, taking the weight off teachers and EAs',
     preview: '/altamyra-preview.jpg',

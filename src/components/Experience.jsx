@@ -15,6 +15,7 @@ const roles = [
     summary: 'Retail banking role focused on client advisory, financial transactions, and branch growth.',
     bullets: [
       'Partnered with advisors on personalized client referrals, generating $1.2M+ in investments and 18% branch growth.',
+      'Built Excel dashboards with advisors to track open sales and follow-ups, lifting close rate from 45% to 95%.',
       'Authenticated clients and upheld KYC/AML and banking privacy regulations, supporting compliance audits and testing.',
       'Earned a 100% customer score in 2026 through clear, concise client service in English, Cantonese, and Mandarin.',
     ],

@@ -31,4 +31,4 @@ npm run lint
 
 ## Subdomains
 
-`vercel.json` redirects `github.`, `linkedin.`, `resume.` and `altamyra.avikwok.dev` to their targets. `jobhunt.`, `wordhunt.` and `mushu.avikwok.dev` are separate Vercel projects.
+`vercel.json` redirects `github.`, `linkedin.`, `resume.` and `altamyra.avikwok.dev` to their targets. `jobhunt.`, `sixfingers.`, `wordhunt.` and `mushu.avikwok.dev` are separate Vercel projects.
