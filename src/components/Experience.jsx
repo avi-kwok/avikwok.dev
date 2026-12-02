@@ -57,11 +57,15 @@ const awards = [
   {
     date: 'Oct 2026',
     title: 'First Place, UBC BizTech Product+ 2026',
-    shiny: true,
     featured: true,
     photo: '/productplus.jpg',
-    note: 'My first ever competition in university!',
     body: 'Won first place out of 29 teams and 150+ competitors. Pitched and prototyped an AI agent that pre-positions pharmacy inventory ahead of flu-season demand surges.',
+  },
+  {
+    date: 'Nov 2026',
+    title: 'Best Use of Replit',
+    org: 'UBC BizTech KickStart 2026 · Vancouver, BC',
+    body: 'Won Best Use of Replit with Intuition, a claims app that helps small business owners get paid for the days they were closed.',
   },
   {
     date: 'Nov 2026',

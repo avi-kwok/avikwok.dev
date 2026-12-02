@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { ArrowUpRight } from 'lucide-react'
+import { Sparkles } from './Shiny'
 
-// Featured first, then newest first.
+// Featured first, then in display order.
 const projects = [
   {
     title: 'jobhunt v2',
@@ -10,12 +11,31 @@ const projects = [
     preview: '/jobhunt-v2-preview.jpg',
     previewColor: '#fafafa',
     description:
-      "Other job scrapers make you keep going back to their site to refresh, and email alerts just clutter your inbox with one vague daily digest. So I built jobhunt v2 - every 30 minutes, freshly posted SWE internships and co-ops get sent to your Discord as a notification with the position and company name. It's free for anyone: paste a Discord webhook, pick your countries and levels, and you're set. It scans 403 companies across 31 job boards in under 7 minutes on $0 infrastructure.",
+      "Other job scrapers make you keep going back to their site to refresh, and email alerts just clutter your inbox with one vague daily digest. So I built jobhunt v2 - every 30 minutes, freshly posted SWE internships and co-ops get sent to your Discord as a notification with the position and company name. It's free for anyone and already used by 40 people across North America: paste a Discord webhook, pick your countries and levels, and you're set. It scans 403 companies across 31 job boards in under 7 minutes on $0 infrastructure.",
     tags: ['Python', 'FastAPI', 'Claude API', 'PostgreSQL', 'Oracle Cloud', 'Vercel', 'Supabase', 'SQLite', 'Discord Webhooks', 'ATS REST APIs', 'pytest', 'cron'],
     core: ['Python', 'FastAPI', 'PostgreSQL', 'Oracle Cloud'],
     live: 'https://jobhunt.avikwok.dev',
     liveLabel: 'Subscribe',
     github: 'https://github.com/avi-kwok/jobhunt-v2',
+  },
+  {
+    title: 'Intuition',
+    shiny: true,
+    headline: (
+      <>
+        Helps small business owners get paid for the days they were closed. It{' '}
+        <strong className="font-semibold text-ink">won Best Use of Replit at UBC BizTech KickStart 2026</strong>
+      </>
+    ),
+    preview: '/intuition-preview.jpg',
+    previewColor: '#0a0a0a',
+    description:
+      "After a burst pipe or a fire, small business owners have to prove every receipt and every dollar of lost sales to their insurer, usually while their doors are still closed. Intuition walks them through it - set up the claim once, upload receipts and sales, and it works out the income they lost, flags what's blocking the claim, and builds the claim package to send. I built the Replit side - Postgres persistence with per-session isolation, and Gmail sending with an idempotent send ledger and rate limits - plus the dashboard that boils the whole claim down to one next step.",
+    tags: ['TypeScript', 'React', 'PostgreSQL', 'Replit', 'Express', 'Vite', 'pdf-lib', 'Vitest'],
+    core: ['TypeScript', 'React', 'PostgreSQL', 'Replit'],
+    live: 'https://intuition.gaidaamzar.com/',
+    liveLabel: 'Try the demo',
+    github: 'https://github.com/gaida123/intuition',
   },
   {
     title: 'SixFingers',
@@ -46,17 +66,17 @@ const projects = [
     github: 'https://github.com/vvictort/hackcamp-2026',
   },
   {
-    title: "Avi's Word Hunt Solver",
-    headline: 'Beat your friends at Word Hunt every time, with words laid out so you can enter them fast',
-    preview: '/wordhunt-preview.jpg',
-    previewColor: '#6f9f6f',
+    title: 'Mushu AI',
+    headline: 'Chat with an AI version of Mushu, my real-life Schnoodle',
+    preview: '/mushu-preview.png',
+    previewColor: '#010301',
     description:
-      "Made as a joke for fun (I'm actually decent at Word Hunt, so this is not me coping). Most solvers just dump every word sorted by score, which makes them slow to type in. This one groups words you can enter back to back, like retain, retainer and retainers, so you can \"cheat\" and consistently beat your friends. Solves any board in about 3 ms with a trie and DFS.",
-    tags: ['Python', 'Trie', 'DFS', 'wordfreq', 'HTML', 'JavaScript'],
-    core: ['Python', 'Trie', 'DFS'],
-    live: 'https://wordhunt.avikwok.dev',
+      'A full-stack chatbot that uses Retrieval-Augmented Generation (RAG) to bring Mushu, my real life Schnoodle dog, to life through AI. Built an end-to-end pipeline from document ingestion and vector storage to a deployed streaming chat interface.',
+    tags: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'ONNX', 'Groq', 'Next.js', 'React', 'Vercel', 'Railway'],
+    core: ['Python', 'FastAPI', 'LangChain', 'ChromaDB'],
+    live: 'https://mushu.avikwok.dev',
     liveLabel: 'Try it out',
-    github: 'https://github.com/avi-kwok/WordHuntSolver',
+    github: 'https://github.com/avi-kwok/mushu-AI',
   },
   {
     title: 'Rhume',
@@ -89,17 +109,17 @@ const projects = [
     github: 'https://github.com/avi-kwok/jobhunt',
   },
   {
-    title: 'Mushu AI',
-    headline: 'Chat with an AI version of Mushu, my real-life Schnoodle',
-    preview: '/mushu-preview.png',
-    previewColor: '#010301',
+    title: "Avi's Word Hunt Solver",
+    headline: 'Beat your friends at Word Hunt every time, with words laid out so you can enter them fast',
+    preview: '/wordhunt-preview.jpg',
+    previewColor: '#6f9f6f',
     description:
-      'A full-stack chatbot that uses Retrieval-Augmented Generation (RAG) to bring Mushu, my real life Schnoodle dog, to life through AI. Built an end-to-end pipeline from document ingestion and vector storage to a deployed streaming chat interface.',
-    tags: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'ONNX', 'Groq', 'Next.js', 'React', 'Vercel', 'Railway'],
-    core: ['Python', 'FastAPI', 'LangChain', 'ChromaDB'],
-    live: 'https://mushu.avikwok.dev',
+      "Made as a joke for fun (I'm actually decent at Word Hunt, so this is not me coping). Most solvers just dump every word sorted by score, which makes them slow to type in. This one groups words you can enter back to back, like retain, retainer and retainers, so you can \"cheat\" and consistently beat your friends. Solves any board in about 3 ms with a trie and DFS.",
+    tags: ['Python', 'Trie', 'DFS', 'wordfreq', 'HTML', 'JavaScript'],
+    core: ['Python', 'Trie', 'DFS'],
+    live: 'https://wordhunt.avikwok.dev',
     liveLabel: 'Try it out',
-    github: 'https://github.com/avi-kwok/mushu-AI',
+    github: 'https://github.com/avi-kwok/WordHuntSolver',
   },
   {
     title: 'Ultimate Frisbee Coaching App',
@@ -181,15 +201,28 @@ export default function Projects() {
             key={p.title}
             className={`py-10 grid gap-6 sm:gap-8 ${p.featured ? '' : 'sm:grid-cols-[320px_1fr]'}`}
           >
-            <a
-              href={p.live ?? p.github}
-              target="_blank"
-              rel="noreferrer"
-              className={`relative block ${p.featured ? 'aspect-[16/9]' : 'aspect-[16/10]'} rounded-xl overflow-hidden ring-1 ring-[color-mix(in_srgb,var(--accent)_30%,white)] bg-slate-900`}
-              style={p.previewColor ? { backgroundColor: p.previewColor } : {}}
-            >
-              <Preview src={p.preview} alt={p.title} />
-            </a>
+            <div className="relative self-start">
+              <a
+                href={p.live ?? p.github}
+                target="_blank"
+                rel="noreferrer"
+                className={`relative block ${p.featured ? 'aspect-[16/9]' : 'aspect-[16/10]'} rounded-xl overflow-hidden ring-1 ${p.shiny ? 'ring-amber-300' : 'ring-[color-mix(in_srgb,var(--accent)_30%,white)]'} bg-slate-900`}
+                style={p.previewColor ? { backgroundColor: p.previewColor } : {}}
+              >
+                <Preview src={p.preview} alt={p.title} />
+                {p.shiny && <div className="shine-sweep" style={{ '--shine': 'rgba(251,191,36,.22)' }} />}
+              </a>
+              {p.shiny && (
+                <>
+                  <Sparkles spots={[
+                    { top: -6, right: -6, size: 12, delay: '0s' },
+                    { bottom: -5, left: -6, size: 10, delay: '.8s' },
+                    { top: -4, left: -7, size: 10, delay: '1.6s' },
+                  ]} />
+                  <span className="absolute top-0 right-0 z-10 -translate-y-1/2 translate-x-1/2 rounded-full bg-amber-50 border border-amber-300 shadow-sm px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-amber-700">New</span>
+                </>
+              )}
+            </div>
 
             <div>
               <div>
