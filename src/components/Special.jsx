@@ -1,5 +1,6 @@
 import { Music } from 'lucide-react'
 import { photos, imgProps } from '../gallery'
+import { Sparkles } from './Shiny'
 
 export default function Special({ themes, selectedTheme, setSelectedTheme }) {
   function handleSelect(theme) {
