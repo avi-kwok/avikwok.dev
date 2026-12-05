@@ -28,23 +28,43 @@ export default function Special({ themes, selectedTheme, setSelectedTheme }) {
 
         {/* Photo gallery */}
         <div className="grid grid-cols-2 grid-flow-row-dense gap-x-4 gap-y-8 mb-16">
-          {photos.map(ph => (
-            <figure key={ph.name} className={ph.wide ? 'col-span-2' : ''}>
-              <img
-                {...imgProps(ph)}
-                alt={ph.caption}
-                width={ph.w}
-                height={ph.h}
-                decoding="async"
-                className="w-full h-auto block rounded-xl bg-green-50 ring-1 ring-green-200"
-                draggable={false}
-              />
-              <figcaption className="mt-2 flex justify-between items-baseline gap-3 text-sm">
-                <span className="text-slate-700">{ph.caption}</span>
-                <span className="text-xs text-slate-400 tabular-nums shrink-0">{ph.date}</span>
-              </figcaption>
-            </figure>
-          ))}
+         {photos.map(ph => (
+  <figure key={ph.name} className={ph.wide ? 'col-span-2' : ''}>
+    <div className="relative">
+      <div
+        className={`relative rounded-xl overflow-hidden ring-1 bg-green-50 ${
+          ph.shiny ? 'ring-amber-300' : 'ring-green-200'
+        }`}
+      >
+        <img
+          {...imgProps(ph)}
+          alt={ph.caption}
+          width={ph.w}
+          height={ph.h}
+          decoding="async"
+          className="w-full h-auto block"
+          draggable={false}
+        />
+        {ph.shiny && (
+          <div className="shine-sweep" style={{ '--shine': 'rgba(251,191,36,.22)' }} />
+        )}
+      </div>
+
+      {ph.shiny && (
+        <Sparkles spots={[
+          { top: -6, right: -6, size: 12, delay: '0s' },
+          { bottom: -5, left: -6, size: 10, delay: '.8s' },
+          { top: -4, left: -7, size: 10, delay: '1.6s' },
+        ]} />
+      )}
+    </div>
+
+    <figcaption className="mt-2 flex justify-between items-baseline gap-3 text-sm">
+      <span className="text-slate-700">{ph.caption}</span>
+      <span className="text-xs text-slate-400 tabular-nums shrink-0">{ph.date}</span>
+    </figcaption>
+  </figure>
+))}
         </div>
 
         {/* Theme selector */}
