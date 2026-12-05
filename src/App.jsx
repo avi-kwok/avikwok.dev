@@ -17,7 +17,7 @@ const yoshis = [
   { id: 'projects',   img: '/blueyoshi.png',    label: 'Projects',   shiny: true, accent: '#2563eb' },
   { id: 'experience', img: '/redyoshi.png',     label: 'Experience', title: 'Experience & Awards', accent: '#dc2626' },
   { id: 'skills',     img: '/orangeyoshi.png',  label: 'Skills',     accent: '#ea580c' },
-  { id: 'special',    img: '/specialyoshi.png', label: '???',        accent: '#16a34a' },
+  { id: 'special',    img: '/specialyoshi.png', label: '???',        shiny: true, accent: '#16a34a' },
 ]
 
 const THEMES = [
