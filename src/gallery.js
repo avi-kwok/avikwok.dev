@@ -4,7 +4,7 @@
 // `name` maps to public/gallery/<name>-<width>.webp; w/h are the aspect so the layout doesn't jump.
 // To add a photo: export two WebPs (800 + 1600 wide for `wide`, 450 + 900 otherwise) into public/gallery.
 export const photos = [
-  { name: 'minecraftpr', caption: 'Sub 15 in Minecraft Speedrunning??? Jon Ko = Goat??', date: '12/05/2026', wide: true, w: 1600, h: 900, shiny: true},
+  { name: 'minecraftpr', caption: '1 month hiatus aint stopping me from hitting a Sub 14 PB in Minecraft Speedrunning', date: '12/05/2026', wide: true, w: 1600, h: 900, shiny: true},
   { name: 'teddybear',   caption: 'TEDDY BEAR???',                            date: '11/03/2026', wide: true, w: 1600, h: 1067 },
   { name: 'joji',        caption: 'Joji in Seattle ‼️',                        date: '07/19/2026', w: 900, h: 1200 },
   { name: 'japanbeer',   caption: 'Beer in Japan ✅',                          date: '04/30/2026', w: 900, h: 1200 },
